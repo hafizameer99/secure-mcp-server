@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "secure-mcp-server"
+version = "0.1.0"
+description = "A Model Context Protocol server with role-based access in code, human-in-the-loop writes and an audit log."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.4,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+secure-mcp-server = "secure_mcp_server.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/secure_mcp_server"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
