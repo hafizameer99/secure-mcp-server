@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "project-tracker": {
+      "command": "/absolute/path/to/secure-mcp-server/.venv/bin/python",
+      "args": ["-m", "secure_mcp_server"],
+      "env": {
+        "MCP_USER_EMAIL": "bob@example.com"
+      }
+    }
+  }
+}
